@@ -1,0 +1,9 @@
+HW6 - TDMM (Memory Allocator)
+Name: Moksh Shah
+EID: mps2965
+
+Build:
+bash build.sh
+
+Run:
+./build/hw6
