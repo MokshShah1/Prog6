@@ -1,0 +1,3 @@
+FILE(GLOB TDMM_LIB_SOURCES "*.c")
+add_library(tdmm STATIC ${TDMM_LIB_SOURCES})
+target_include_directories(tdmm PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
