@@ -9,6 +9,7 @@ typedef enum
   BEST_FIT,
   WORST_FIT
 } alloc_strat_e;
+size_t tdmm_bytes_free_payload(void);
 
 void t_init(alloc_strat_e strategy);
 

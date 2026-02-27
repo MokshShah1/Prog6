@@ -7,3 +7,5 @@ add_subdirectory(libtdmm)
 
 add_executable(hw6 main.c)
 target_link_libraries(hw6 tdmm)
+add_executable(test_hw6 test_hw6.c)
+target_link_libraries(test_hw6 tdmm)

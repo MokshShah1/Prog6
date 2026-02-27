@@ -29,6 +29,25 @@ static size_t bytes_from_os = 0;
 static size_t bytes_in_use = 0;
 static size_t peak_bytes_in_use = 0;
 
+size_t tdmm_bytes_free_payload(void)
+{
+    size_t total;
+    heap_block_t *cursor;
+
+    total = 0;
+    cursor = block_list_head;
+
+    while (cursor != NULL)
+    {
+        if (cursor->free_flag != 0)
+        {
+            total += (size_t)cursor->payload_bytes;
+        }
+        cursor = cursor->next;
+    }
+
+    return total;
+}
 static size_t round_up(size_t value, size_t multiple)
 {
     size_t remainder;
